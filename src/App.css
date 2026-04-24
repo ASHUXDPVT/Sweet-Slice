@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-bg {
+  background: linear-gradient(to bottom right, #fff7f9, #fff0f5);
+}
