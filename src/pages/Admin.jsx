@@ -15,7 +15,7 @@ export default function Admin() {
 
   /* Load Cakes */
   function fetchCakes() {
-    fetch("http://localhost:5000/api/cakes")
+    fetch("https://sweet-slice-backend.onrender.com/api/cakes")
       .then((res) => res.json())
       .then((data) => setCakes(data))
       .catch((err) => console.log(err));
@@ -48,7 +48,7 @@ export default function Admin() {
       return;
     }
 
-    fetch("http://localhost:5000/api/cakes", {
+    fetch("https://sweet-slice-backend.onrender.com/api/cakes", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -70,7 +70,7 @@ export default function Admin() {
 
   /* Delete Cake */
   function deleteCake(id) {
-    fetch(`http://localhost:5000/api/cakes/${id}`, {
+    fetch(`https://sweet-slice-backend.onrender.com/api/cakes/${id}`, {
       method: "DELETE",
     }).then(() => fetchCakes());
   }

@@ -11,7 +11,7 @@ export default function Home() {
   const dispatch = useDispatch();
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/cakes")
+    fetch("https://sweet-slice-backend.onrender.com/api/cakes")
       .then((res) => res.json())
       .then((data) => setCakes(data))
       .catch((err) => console.log(err));
