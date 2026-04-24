@@ -1,16 +1,66 @@
-# React + Vite
+# 🎂 Sweet Slice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sweet Slice is a full-stack cake ordering web application built using the MERN stack.  
+Users can browse cakes, view product details, add items to cart, and place orders through WhatsApp.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Frontend: https://sweet-slice-pearl.vercel.app/  
+Backend API: https://sweet-slice-backend.onrender.com/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🧁 Browse cake products
+- 🔍 Product details page
+- 🛒 Add to cart / update quantity
+- 💳 Checkout page
+- 📱 WhatsApp order integration
+- 🔐 Hidden admin panel
+- 📦 MongoDB database integration
+- 📱 Fully responsive design
+- 🌐 Live deployed frontend + backend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+- Redux Toolkit
+- React Router DOM
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+
+### Deployment
+- Vercel (Frontend)
+- Render (Backend)
+
+---
+
+## 📚 What I Learned
+Full-stack MERN project development
+REST API creation and integration
+Redux state management
+Deployment on Vercel and Render
+MongoDB Atlas database connection
+Responsive UI design
+Debugging real-world production issues
+
+---
+
+### 👨‍💻 Author
+- Ashutosh Pandey
+BCA Student | MERN Stack Developer | DSA with Java
+---
+
+### ⭐ Support
+If you like this project, give it a star on GitHub.
+---
